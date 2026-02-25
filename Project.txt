@@ -1,0 +1,128 @@
+Project Name: Friendly Expense Manager
+Goal: Develop a cross-platform mobile app (iOS & Android) and web version that allows friends, roommates, and small groups to track, share, and manage their shared expenses seamlessly. The app should focus on user-friendly design, accurate expense tracking, and secure settlements.
+
+Core Features and Requirements:
+
+User Authentication & Profile
+
+Sign up / Login via email, phone, Google, or Facebook.
+
+User profile includes name, photo, email, and default currency.
+
+Option to set notification preferences.
+
+Group Management
+
+Users can create multiple groups (e.g., “Roommates”, “Trip to Murree”).
+
+Invite friends via email, phone number, or unique link.
+
+Groups have group name, optional image, and default currency.
+
+Expense Management
+
+Add an expense with fields:
+
+Amount
+
+Expense title / description
+
+Category (Food, Travel, Rent, Utilities, Entertainment, Others)
+
+Paid by (single or multiple users)
+
+Split type: Equal, Percentage, Exact Amount, Share by Item
+
+Optional photo of receipt
+
+Automatic calculation of who owes whom based on split.
+
+Debts & Settlements
+
+Show balance for each user in the group.
+
+Smart simplification of debts to minimize transactions.
+
+“Settle Up” option via cash, bank transfer, or integrated payment gateways (PayPal, Stripe, etc.).
+
+Notifications & Reminders
+
+Notify users when:
+
+A new expense is added
+
+A payment is due
+
+A group member settles their share
+
+Push notifications and optional email reminders.
+
+Reports & Analytics
+
+Summary of monthly / weekly / custom period expenses.
+
+Pie charts, bar charts for expense categories.
+
+Leaderboard style display of who owes most / least.
+
+Multi-Currency Support
+
+Users can set personal currency.
+
+App can convert amounts automatically using live exchange rates.
+
+Security & Privacy
+
+End-to-end encryption for sensitive data.
+
+GDPR / local compliance for user data.
+
+Optional passcode or biometric lock for app access.
+
+UI / UX Requirements
+
+Clean, minimalistic, and mobile-first design.
+
+Easy navigation: Dashboard → Groups → Expenses → Reports → Profile.
+
+Color-coded balances (green = credit, red = debt).
+
+Extra Features (Optional for Premium Version)
+
+Recurring expenses (monthly rent, subscriptions)
+
+Custom categories
+
+Export expenses as CSV / PDF
+
+Offline mode (syncs when online)
+
+Deliverables
+
+Fully functional iOS and Android apps with backend.
+
+Web portal for managing groups and expenses.
+
+Documentation for API, database schema, and deployment.
+
+Testing scripts and bug-free release ready build.
+
+Tech Stack Suggestion (Optional)
+
+Frontend: React Native / Flutter
+
+Backend: Node.js / Django / Firebase
+
+Database: PostgreSQL / MongoDB
+
+Payment settle up option
+
+Hosting: AWS / Firebase / Heroku
+
+Additional Notes:
+
+The app should prioritize simplicity, speed, and accuracy.
+
+UI should be intuitive enough for non-tech savvy users.
+
+All calculations should be accurate to the cent/paisa, and rounding errors minimized.
